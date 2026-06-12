@@ -1,0 +1,12 @@
+schema_version: 1
+team:
+  number: 1
+  folder_name: team01-news-catcher
+  name: news-catcher
+  members:
+    - name: 홍길동
+      role: Backend, AI
+      github: gildong
+project:
+  title: AI News Catcher
+  summary: 관심사 기반 뉴스 수집·요약 서비스입니다.
