@@ -1,0 +1,12 @@
+schema_version: 1
+team:
+  number: 3
+  folder_name: team03-secret-leak
+  name: secret-leak
+  members:
+    - name: 김철수
+      role: Backend
+      github: chulsoo
+project:
+  title: Secret Leak Demo
+  summary: 금지 파일(.env)을 포함한 제출 예시입니다.
